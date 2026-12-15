@@ -1,0 +1,134 @@
+{
+  "game": "VR Cooking Simulator",
+  "version": "MVP-0.1",
+  "recipes": [
+    {
+      "id": "veg_soup",
+      "name": "Овощной суп",
+      "ingredients": [
+        "овощи",
+        "вода"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "action": "cut",
+          "target": "овощи",
+          "hint": "Проведи ножом по линиям"
+        },
+        {
+          "n": 2,
+          "action": "add",
+          "target": "кастрюля",
+          "ingredient": "овощи"
+        },
+        {
+          "n": 3,
+          "action": "add",
+          "target": "кастрюля",
+          "ingredient": "вода"
+        },
+        {
+          "n": 4,
+          "action": "stove",
+          "heat": "medium"
+        },
+        {
+          "n": 5,
+          "action": "timer",
+          "seconds": 10,
+          "requires_heat": "medium"
+        }
+      ]
+    },
+    {
+      "id": "pasta",
+      "name": "Паста",
+      "ingredients": [
+        "макаронные изделия",
+        "вода",
+        "специи"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "action": "prepare",
+          "target": "продукты"
+        },
+        {
+          "n": 2,
+          "action": "add",
+          "target": "кастрюля",
+          "ingredient": "вода"
+        },
+        {
+          "n": 3,
+          "action": "stove",
+          "heat": "high",
+          "until": "water_boils"
+        },
+        {
+          "n": 4,
+          "action": "add",
+          "target": "кастрюля",
+          "ingredient": "макаронные изделия"
+        },
+        {
+          "n": 5,
+          "action": "timer",
+          "seconds": 10,
+          "requires_heat": "medium"
+        }
+      ]
+    },
+    {
+      "id": "fried_veg",
+      "name": "Жареные овощи",
+      "ingredients": [
+        "овощи",
+        "масло",
+        "специи"
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "action": "cut",
+          "target": "овощи"
+        },
+        {
+          "n": 2,
+          "action": "add",
+          "target": "сковорода",
+          "ingredient": "масло"
+        },
+        {
+          "n": 3,
+          "action": "stove",
+          "heat": "medium"
+        },
+        {
+          "n": 4,
+          "action": "add",
+          "target": "сковорода",
+          "ingredient": "овощи"
+        },
+        {
+          "n": 5,
+          "action": "stir",
+          "count": 5
+        },
+        {
+          "n": 6,
+          "action": "timer",
+          "seconds": 8
+        }
+      ]
+    }
+  ],
+  "step_states": [
+    "not_started",
+    "in_progress",
+    "done",
+    "needs_retry"
+  ]
+}
